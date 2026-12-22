@@ -12,23 +12,17 @@ I use small experiments to study how knowledge representation affects retrieval.
 
 HippoRAG led me to associative memory and Personalized PageRank. In my experiments, a walk through a graph can surface a useful connection, but a high score can also point to a transfer in the wrong direction. I’m interested in how agentic retrieval and autonomous reasoning systems can recognize that gap, look for missing evidence and decide when to defer to a person.
 
-## Research projects
+## Selected research
 
-### [Structured Retrieval Lab](https://github.com/WorkstationX/structured-retrieval-lab)
+**Structured retrieval.** In one fictional referral exercise, the sender and recipient appear together with the right document, yet the transfer runs in the opposite direction. I compare ways of finding related records and checking whether they support a specific claim. In a small experiment with explicit roles, a simple record lookup recovered the same supported paths as a more elaborate representation.
 
-[Download the offline evidence explorer](https://github.com/WorkstationX/structured-retrieval-lab/raw/refs/heads/main/workbench.html) and open the HTML file in a browser. Change a fictional referral, withdraw its source or trace a chain between research teams. The accompanying experiments compare pairwise graphs, role-bound records and associative retrieval.
+**Multilingual clinical communication.** In DENTRA, I study how an assistant handles uncertainty in English, Urdu and Roman Urdu. A patient asking about a time slot can easily be mistaken for someone confirming it. My workbench lets reviewers assess how well responses preserve that distinction.
 
-### [DENTRA | Evaluating Multilingual AI Assistants](https://github.com/WorkstationX/dentra-multidomain-clinical-ai)
+**Biomedical information retrieval.** I compare lexical and semantic search on fictional service notes. In an exploratory set, exact lexical search returned no matches for eight Urdu-script and Roman Urdu questions against English notes. I’d like to test how well that observation holds with independently authored questions.
 
-An offline workbench for masked review of fictional dental enquiries in English, Urdu and Roman Urdu. Reviewers assess whether responses preserve intent and avoid unsupported commitments. Clinical performance remains unmeasured.
+**Human oversight.** I use simulated conversations to examine what happens to a pending reply when someone withdraws consent, a staff member takes over or processing is interrupted.
 
-### [Multilingual biomedical retrieval](https://github.com/WorkstationX/multilingual-biomedical-retrieval)
-
-I compare lexical search, dense retrieval and rank fusion over fictional English service notes. In a small exploratory set, lexical search returned no hits for the eight Urdu-script and Roman Urdu questions. I’d like to study these gaps with independently judged queries.
-
-### [Clinical agent reliability](https://github.com/WorkstationX/clinical-agent-reliability)
-
-I simulate consent withdrawal, human takeover and interrupted processing to see what happens to queued replies. These tests describe software behavior under controlled conditions. They do not measure real-world delivery or patient outcomes.
+These are exploratory studies and software experiments. They have not established clinical effectiveness. The research repositories are private. I can demonstrate selected fictional cases in an academic discussion.
 
 ## Working within constraints
 
