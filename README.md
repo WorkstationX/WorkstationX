@@ -1,9 +1,8 @@
 # Hamza Ali, BDS
 
-**Applied Artificial Intelligence · Multilingual Language Systems · Health Informatics**  
 Lahore, Pakistan
 
-I build tools to study how AI assistants handle language, uncertainty and human oversight. My background in dentistry gives me a practical starting point for that work.
+I’m a dentist exploring applied artificial intelligence, multilingual language systems and human–AI interaction. Dentistry gives me a starting point for research in biomedical and health informatics, especially how to build reliable agentic systems that respect human decisions.
 
 ## A question I’m exploring
 
@@ -12,21 +11,22 @@ I build tools to study how AI assistants handle language, uncertainty and human 
 
 An assistant can understand the time perfectly and still get the decision wrong. How do we measure whether it respects the boundary between asking about an action and authorizing it?
 
-## DENTRA | Evaluating Multilingual AI Assistants
+## Research projects
 
-`dentra-multidomain-clinical-ai`
+### [DENTRA | Evaluating Multilingual AI Assistants](https://github.com/WorkstationX/dentra-multidomain-clinical-ai)
 
-I’m developing an offline evaluation workbench for comparing AI responses in English, Urdu and Roman Urdu. The first study design uses fictional appointment enquiries across four dental specialties. Reviewers assess whether responses preserve intent, avoid unsupported promises and stay grounded in the information provided.
+I’m developing an offline workbench for comparing responses to fictional dental enquiries in English, Urdu and Roman Urdu. Reviewers assess whether each reply preserves intent, avoids unsupported promises and stays grounded in the available information. The prototype supports masked assessment and reviewer agreement analysis. Clinical performance remains unmeasured.
 
-The prototype supports masked comparison and reviewer agreement analysis. Clinical performance has yet to be evaluated.
+### [Multilingual biomedical retrieval](https://github.com/WorkstationX/multilingual-biomedical-retrieval)
+
+I compare lexical search, dense retrieval and rank fusion over fictional English service notes. In an exploratory set of 16 questions, lexical search returned no hits for the eight Urdu-script and Roman Urdu questions. The small, developer-judged sample motivates further work on retrieval across scripts.
+
+### [Clinical agent reliability](https://github.com/WorkstationX/clinical-agent-reliability)
+
+I use simulated conversations to test consent withdrawal, staff takeover and recovery after interruptions. These tests examine software behavior under specified conditions. Real-world delivery and patient outcomes remain untested.
 
 ## Collaboration interests
 
-I welcome collaboration on multilingual evaluation, information retrieval and human oversight in digital health. I’m particularly interested in how researchers and clinicians can design realistic test cases together.
+I welcome collaboration on multilingual evaluation, information retrieval and human oversight in digital health. I’m especially interested in how clinicians and researchers can design realistic evaluation cases together.
 
-## Related experiments
-
-- **multilingual-biomedical-retrieval** compares lexical, dense and hybrid search over fictional dental service notes. I’m interested in which requests a search system misses across scripts and languages.
-- **clinical-agent-reliability** tests what happens to consent, queued replies and conversation state when staff take over or processing stops.
-
-Both are exploratory engineering projects. The examples and software were developed with AI assistance.
+The software, examples and documentation were developed with AI assistance.
