@@ -2,36 +2,40 @@
 
 Lahore, Pakistan
 
-I’m a dental surgeon interested in how AI systems connect knowledge across disciplines and use it to support decisions. I first came to these questions through healthcare. A patient could ask about an appointment in more than one language, and a fluent reply could still miss what they wanted.
+I’m a dental surgeon. Balancing clinical responsibilities in Lahore and Islamabad made me pay close attention to the small details that coordination depends on. Who sent a scan? Who received it? Did someone ask about an appointment or agree to one? A message can mention all the right people and still leave the most important question unanswered.
 
-That practical problem led me to a wider question. When the evidence for a decision is scattered across several sources, how can a system tell which facts belong together?
+That experience drew me to multilingual communication and biomedical informatics. It also led me to a broader question about applied AI. When information is scattered across disciplines and sources, how can a system find the connections without inventing one?
 
 ## What I’m exploring
 
-I study knowledge representation through small retrieval experiments. GraphRAG and HypergraphRAG interest me because they offer different ways to represent connections between facts. HippoRAG led me to explore associative memory and Personalized PageRank. I’m especially curious about the point where a useful association becomes an unsupported inference.
+I use small experiments to study how knowledge representation affects retrieval. GraphRAG interests me for the way it organizes related information across a collection. HyperGraphRAG raises a question closer to my clinical starting point. Which details have to stay together for a record to retain its meaning?
 
-I also work on multilingual information retrieval and human–AI interaction in biomedical and health informatics. For autonomous agents, I want to understand when a system should act, ask for clarification or hand a decision back to a person.
+HippoRAG led me to associative memory and Personalized PageRank. In my experiments, a walk through a graph can surface a useful connection, but a high score can also point to a transfer in the wrong direction. I’m interested in how agentic retrieval and autonomous reasoning systems can recognize that gap, look for missing evidence and decide when to defer to a person.
 
 ## Research projects
 
 ### [Structured Retrieval Lab](https://github.com/WorkstationX/structured-retrieval-lab)
 
-Can several true pairs suggest a relationship that nobody recorded? I compare graph projections and hyperedge representations on fictional exchanges between research teams. Keeping the identity of each observation proved as effective as role-aware incidence matching for complete claims in this experiment.
+[Download the offline evidence explorer](https://github.com/WorkstationX/structured-retrieval-lab/raw/refs/heads/main/workbench.html) and open the HTML file in a browser. Change a fictional referral, withdraw its source or trace a chain between research teams. The accompanying experiments compare pairwise graphs, role-bound records and associative retrieval.
 
 ### [DENTRA | Evaluating Multilingual AI Assistants](https://github.com/WorkstationX/dentra-multidomain-clinical-ai)
 
-An offline workbench for masked review of fictional dental enquiries in English, Urdu and Roman Urdu. Reviewers assess whether replies preserve intent and avoid unsupported commitments. Clinical performance remains unmeasured.
+An offline workbench for masked review of fictional dental enquiries in English, Urdu and Roman Urdu. Reviewers assess whether responses preserve intent and avoid unsupported commitments. Clinical performance remains unmeasured.
 
 ### [Multilingual biomedical retrieval](https://github.com/WorkstationX/multilingual-biomedical-retrieval)
 
-I compare lexical search, dense retrieval and rank fusion over fictional English service notes. In a small exploratory set, lexical search returned no hits for the eight Urdu-script and Roman Urdu questions. I’m interested in how to evaluate those gaps with independently judged queries.
+I compare lexical search, dense retrieval and rank fusion over fictional English service notes. In a small exploratory set, lexical search returned no hits for the eight Urdu-script and Roman Urdu questions. I’d like to study these gaps with independently judged queries.
 
 ### [Clinical agent reliability](https://github.com/WorkstationX/clinical-agent-reliability)
 
-I use simulated conversations to test how consent withdrawal, staff takeover and processing interruptions affect queued replies. The tests cover software behavior under specified conditions. Real-world delivery and patient outcomes remain untested.
+I simulate consent withdrawal, human takeover and interrupted processing to see what happens to queued replies. These tests describe software behavior under controlled conditions. They do not measure real-world delivery or patient outcomes.
+
+## Working within constraints
+
+I’m interested in what a small team can reproduce with limited compute. That shapes how I approach cloud computing, containerization and LLMOps. I want to understand which decisions can run locally, how to track changes in model behavior, and what permissions a system should have when it uses external tools through the Model Context Protocol (MCP).
 
 ## Collaboration
 
-I welcome collaboration with researchers and clinicians working on structured retrieval, multilingual evaluation and human oversight. I’d particularly like to compare independently written cases where two sources appear to agree but describe different events.
+I welcome collaboration with faculty, clinicians and researchers on multilingual evaluation, structured retrieval and human oversight. A question I’d especially like to test with independent case authors is how often individually relevant sources lead a system to combine details from different events.
 
 The software, examples and documentation were developed with AI assistance.
