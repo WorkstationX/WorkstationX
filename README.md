@@ -2,31 +2,36 @@
 
 Lahore, Pakistan
 
-I’m a dentist exploring applied artificial intelligence, multilingual language systems and human–AI interaction. Dentistry gives me a starting point for research in biomedical and health informatics, especially how to build reliable agentic systems that respect human decisions.
+I’m a dental surgeon interested in how AI systems connect knowledge across disciplines and use it to support decisions. I first came to these questions through healthcare. A patient could ask about an appointment in more than one language, and a fluent reply could still miss what they wanted.
 
-## A question I’m exploring
+That practical problem led me to a wider question. When the evidence for a decision is scattered across several sources, how can a system tell which facts belong together?
 
-*“Kal shaam ka dekh lein, abhi book na karna.”*  
-“Please check tomorrow evening, but don’t book it yet.”
+## What I’m exploring
 
-An assistant can understand the time perfectly and still get the decision wrong. How do we measure whether it respects the boundary between asking about an action and authorizing it?
+I study knowledge representation through small retrieval experiments. GraphRAG and HypergraphRAG interest me because they offer different ways to represent connections between facts. HippoRAG led me to explore associative memory and Personalized PageRank. I’m especially curious about the point where a useful association becomes an unsupported inference.
+
+I also work on multilingual information retrieval and human–AI interaction in biomedical and health informatics. For autonomous agents, I want to understand when a system should act, ask for clarification or hand a decision back to a person.
 
 ## Research projects
 
+### [Structured Retrieval Lab](https://github.com/WorkstationX/structured-retrieval-lab)
+
+Can several true pairs suggest a relationship that nobody recorded? I compare graph projections and hyperedge representations on fictional exchanges between research teams. Keeping the identity of each observation proved as effective as role-aware incidence matching for complete claims in this experiment.
+
 ### [DENTRA | Evaluating Multilingual AI Assistants](https://github.com/WorkstationX/dentra-multidomain-clinical-ai)
 
-I’m developing an offline workbench for comparing responses to fictional dental enquiries in English, Urdu and Roman Urdu. Reviewers assess whether each reply preserves intent, avoids unsupported promises and stays grounded in the available information. The prototype supports masked assessment and reviewer agreement analysis. Clinical performance remains unmeasured.
+An offline workbench for masked review of fictional dental enquiries in English, Urdu and Roman Urdu. Reviewers assess whether replies preserve intent and avoid unsupported commitments. Clinical performance remains unmeasured.
 
 ### [Multilingual biomedical retrieval](https://github.com/WorkstationX/multilingual-biomedical-retrieval)
 
-I compare lexical search, dense retrieval and rank fusion over fictional English service notes. In an exploratory set of 16 questions, lexical search returned no hits for the eight Urdu-script and Roman Urdu questions. The small, developer-judged sample motivates further work on retrieval across scripts.
+I compare lexical search, dense retrieval and rank fusion over fictional English service notes. In a small exploratory set, lexical search returned no hits for the eight Urdu-script and Roman Urdu questions. I’m interested in how to evaluate those gaps with independently judged queries.
 
 ### [Clinical agent reliability](https://github.com/WorkstationX/clinical-agent-reliability)
 
-I use simulated conversations to test consent withdrawal, staff takeover and recovery after interruptions. These tests examine software behavior under specified conditions. Real-world delivery and patient outcomes remain untested.
+I use simulated conversations to test how consent withdrawal, staff takeover and processing interruptions affect queued replies. The tests cover software behavior under specified conditions. Real-world delivery and patient outcomes remain untested.
 
-## Collaboration interests
+## Collaboration
 
-I welcome collaboration on multilingual evaluation, information retrieval and human oversight in digital health. I’m especially interested in how clinicians and researchers can design realistic evaluation cases together.
+I welcome collaboration with researchers and clinicians working on structured retrieval, multilingual evaluation and human oversight. I’d particularly like to compare independently written cases where two sources appear to agree but describe different events.
 
 The software, examples and documentation were developed with AI assistance.
